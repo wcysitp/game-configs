@@ -1,0 +1,30 @@
+{
+  "adsEnabled": true,
+  "interstitialEnabled": true,
+  "bannerEnabled": true,
+  "rewardedEnabled": true,
+  "interstitialCooldownSec": 120,
+  "stores": {
+    "rustore": {
+      "adsEnabled": true,
+      "interstitialEnabled": true,
+      "bannerEnabled": true,
+      "rewardedEnabled": true,
+      "interstitialCooldownSec": 120
+    },
+    "appgallery": {
+      "adsEnabled": true,
+      "interstitialEnabled": true,
+      "bannerEnabled": true,
+      "rewardedEnabled": true,
+      "interstitialCooldownSec": 120
+    },
+    "googleplay": {
+      "adsEnabled": true,
+      "interstitialEnabled": true,
+      "bannerEnabled": true,
+      "rewardedEnabled": true,
+      "interstitialCooldownSec": 120
+    }
+  }
+}
