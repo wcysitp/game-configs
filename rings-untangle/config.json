@@ -1,0 +1,7 @@
+{
+  "interstitialsEnabled": true,
+  "interstitialCooldownSec": 90,
+  "bannerEnabled": true,
+  "rewardedEnabled": true,
+  "stores": {}
+}
